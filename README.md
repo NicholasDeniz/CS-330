@@ -5,9 +5,11 @@
 
       What new design skills has your work on the project helped you to craft?
 
-            I learned to design a 3D scene by breaking down a reference into simple shapes. I would use those simple shapes to create complex objects like a mug. I would improve upon the scene useing lighting, textures, and             materials to bring it to life. I would also keep the user in mind. Making sure that the design of the camera is smooth and easy to use. 
+            I learned to design a 3D scene by breaking down a reference into simple shapes. I would use those simple shapes to create complex objects like a mug. I would improve upon the scene useing lighting, textures,               and materials to bring it to life. I would also keep the user in mind. Making sure that the design of the camera is smooth and easy to use. 
       
       What design process did you follow for your project work?
+
+            
   
       How could tactics from your design approach be applied in future work?
 

@@ -18,13 +18,23 @@
 "How do I approach developing programs?"
 
       What new development strategies did you use while working on your 3D scene?
+
+      I do small features or objects at a time. Making sure it is correct and bug free before moving forward. I also relied on the OpenGL sample to keep my structure similar and correct. I had to keep testing the visuals aftr each change to make sure it is coming out how I envisioned it. 
   
       How did iteration factor into your development?
+
+      Iteration was quite important in my development. Like I said, after each change and addition I made I had to check the visuals and declare it bug free. Repeatedly testing scale, rotation, and position to make sure it matched my reference. I also had trouble with the lighting so I had to make sure I was doing that well. 
   
       How has your approach to developing code evolved throughout the milestones, which led you to the project’s completion?
+
+      At the start I rushed to make the scene complete. Trying to get the finished scene out there. Which meant I made mistakes that I learned from to make it better. Making me keep a clear structure, balance lighting with Phong, improve controls, and match each requirement set by the assignment. 
 
 "How can computer science help me in reaching my goals?"
 
       How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future educational pathway?
+
+      CS 330 help me strengthen my programing concepts like transformations, coordinate systems, and debugging the visuals. These skills will help me in future classes that involve simulations, game development, and projects that require a visual output. 
   
       How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future professional pathway?
+
+      In CS330 made me learn how rendering pipelines work, how lighting/textures affect and enhance a scene, and how inputs control the camera in many different and useful ways. It generally improved my ability to design a scene and apply it into a functional interactice application. 
